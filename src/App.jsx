@@ -9,6 +9,10 @@ import LoginForm from './exercises/LoginForm'
 import Timer from './exercises/Timer'
 import FetchData from './exercises/FetchData'
 import CounterTwo from './exercises/CounterTwo'
+import PomodoroTimer from './exercises/PomodoroTimer'
+import MoreFetch from './exercises/MoreFetch'
+import Debounce from './exercises/Debounce'
+import WindowSize from './exercises/WindowSize'
 
 import './App.css'
 import FetchMeteo from './exercises/FetchMeteo'
@@ -44,6 +48,14 @@ function App() {
       <FetchMeteo />
 
       <CounterTwo />
+
+      <PomodoroTimer />
+
+      <Debounce />
+
+      <WindowSize />
+
+      <MoreFetch />
 
     </>
   )
