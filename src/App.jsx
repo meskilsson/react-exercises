@@ -8,6 +8,7 @@ import ControlledSort from './exercises/ControlledSort'
 import LoginForm from './exercises/LoginForm'
 import Timer from './exercises/Timer'
 import FetchData from './exercises/FetchData'
+import CounterTwo from './exercises/CounterTwo'
 
 import './App.css'
 import FetchMeteo from './exercises/FetchMeteo'
@@ -41,6 +42,8 @@ function App() {
       <FetchData />
 
       <FetchMeteo />
+
+      <CounterTwo />
 
     </>
   )
